@@ -4,7 +4,10 @@
 -->
 
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:05080d,45:063b2b,100:00c853&height=190&section=header&text=AKSHAT%20AWASTHI&fontSize=42&fontColor=ffffff&fontAlignY=36&desc=DATA%20SCIENCE%20%2F%20MACHINE%20LEARNING&descAlignY=58&descSize=16&animation=fadeIn" alt="Animated green wave banner" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png" />
+    <img width="100%" src="assets/banner-light.png" alt="Akshat Awasthi" />
+  </picture>
 
   <a href="https://git.io/typing-svg">
     <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=22&duration=2800&pause=850&color=39FF14&center=true&vCenter=true&width=720&lines=Aspiring+Data+Scientist;ML+%26+AI+Enthusiast;Building+things.+Learning+the+math.;Curiosity+in%2C+better+systems+out." alt="Typing introduction" />
