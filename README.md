@@ -4,6 +4,10 @@
 -->
 
 <div align="center">
+  <img width="100%" src="assets/ok-computer-banner.png" alt="OK Computer — the more u larp is the less u larp" />
+
+  <br/>
+
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png" />
     <img width="100%" src="assets/banner-light.png" alt="Akshat Awasthi — Tsundere Profile Banner" />
