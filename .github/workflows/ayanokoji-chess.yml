@@ -1,0 +1,45 @@
+name: Update Ayanokoji chess & tsundere stats
+
+on:
+  schedule:
+    - cron: "17 0 * * *"
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - "scripts/generate_ayanokoji_chess.py"
+      - ".github/workflows/ayanokoji-chess.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Generate Ayanokoji chess contribution & stats SVGs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_USER: dankakshat
+        run: python scripts/generate_ayanokoji_chess.py
+
+      - name: Commit updated SVGs if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add assets/ayanokoji-chess-dark.svg assets/ayanokoji-chess-light.svg assets/tsundere-stats-dark.svg assets/tsundere-stats-light.svg
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: update ayanokoji chess grid & stats"
+            git push
+          else
+            echo "No contribution changes to commit."
+          fi

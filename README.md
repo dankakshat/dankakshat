@@ -1,47 +1,54 @@
 <!--
-  @dankakshat — profile README
-  Built with curiosity, caffeine, and questionable commit messages.
+  @dankakshat — Pure Tsundere Edition
+  I-It's not like I spent hours perfecting my README for you... b-baka!!
 -->
 
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png" />
-    <img width="100%" src="assets/banner-light.png" alt="Akshat Awasthi" />
+    <img width="100%" src="assets/banner-light.png" alt="Akshat Awasthi — Tsundere Profile Banner" />
   </picture>
 
+  <br/><br/>
+
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=22&duration=2800&pause=850&color=39FF14&center=true&vCenter=true&width=720&lines=Aspiring+Data+Scientist;ML+%26+AI+Enthusiast;Building+things.+Learning+the+math.;Curiosity+in%2C+better+systems+out." alt="Typing introduction" />
+    <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=700&size=21&duration=2700&pause=850&color=FF7EB6&center=true&vCenter=true&width=760&lines=I-It's+not+like+I+wanted+you+to+visit...%20b-baka!;Aspiring+Data+Scientist+(only+when+I+feel+like+it!);ML+%26+AI+Builder...%20d-don't+expect+me+to+impress+you!;Hmph!+Fine%2C+look+around+if+you+insist..." alt="Tsundere typing intro" />
   </a>
 
   <br/>
 
   <a href="https://www.linkedin.com/in/dankakshat">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn%20(D--Don't%20Follow!)-FF4D6D?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="https://github.com/dankakshat">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+    <img src="https://img.shields.io/badge/GitHub%20(Stop%20Stalking!)-C9184A?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
   <a href="mailto:akshatorignal@gmail.com">
-    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+    <img src="https://img.shields.io/badge/Email%20(Only%20If%20Urgent!)-FF7EB6?style=for-the-badge&logo=gmail&logoColor=1A0B14" alt="Email" />
   </a>
 
   <br/><br/>
 
-  <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=500&size=17&duration=3600&pause=1200&color=9BE9A8&center=true&vCenter=true&width=700&lines=%22the+more+u+larp+is+the+less+u+larp%22" alt="Animated quote: the more u larp is the less u larp" />
-
+  <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=16&duration=3400&pause=1100&color=FFB3D9&center=true&vCenter=true&width=760&lines=%22I-I+only+write+clean+code+because+messy+repos+annoy+me%2C+okay%3F!%22;%22%E5%8B%98%E9%81%95%E3%81%84%E3%81%97%E3%81%AA%E3%81%84%E3%81%A7%E3%82%88%E3%81%AD%E3%81%A3%EF%BC%81%20Don't+misunderstand!%22" alt="Tsundere quote" />
 </div>
 
 ---
 
-## 🧭 About Me
+## 🌸 Hmph! Fine, Read About Me... Not Like I Care!
 
-- 🎓 B.Tech CSE student focused on **Data Science and Machine Learning**.
-- 🌱 Building foundations in **Python, mathematics, data analysis, and DSA**.
-- 🧪 Interested in ML research, intelligent systems, and engineering beyond tutorials.
-- 🛠️ I enjoy turning ideas into working software — from visualizers to camera and AI experiments.
-- 🎯 Working towards becoming a strong problem-solver and ML engineer.
+<img align="right" width="235" src="assets/tsundere-pout.png" alt="Hmph! Don't stare at my bio, b-baka!" />
 
-## ⚙️ Tech Stack
+- 🎓 **B.Tech CSE** student grinding **Data Science & Machine Learning** — *d-don't get the wrong idea, I just happen to like the math!*
+- 💢 Building razor-sharp foundations in **Python, mathematics, data analysis, and DSA** *(no, I'm not trying to show off for you!)*
+- 🧪 Obsessed with **ML research & intelligent systems** beyond basic tutorials... *not like I need your approval or anything!*
+- 🛠️ Turning stubborn ideas into working software — from visualizers to camera & AI experiments *(h-hmph, obviously mine run cleaner!)*
+- 🎯 Aiming to become a cracked **ML engineer & problem-solver** — *j-just keep watching if you want, okay?!*
+
+<br clear="right"/>
+
+---
+
+## 💢 Tools I Totally Didn't Master Just To Look Cool
 
 <div align="center">
 
@@ -49,53 +56,71 @@
 
 </div>
 
-**Also exploring:** data visualization, machine learning fundamentals, research papers, and competitive programming.
+<p align="center">
+  <em>"Also poking at data visualization, ML fundamentals, research papers, and competitive programming... b-but stop asking me about it!"</em>
+</p>
 
-## 🚀 Selected Projects
+---
 
-| Project | What it is |
+## 🎀 Stuff I Built... S-Stop Staring At My Repos!
+
+| Project | What it is (not that you asked!) |
 |---|---|
-| [**AURORA-cam**](https://github.com/dankakshat/AURORA-cam) | Camera-focused software project exploring creative imaging and interaction. |
-| [**Linear Algebra Visualizer**](https://github.com/dankakshat/Linear-Algebra-Visualizer) | An interactive way to explore and understand linear algebra concepts. |
-| [**papers**](https://github.com/dankakshat/papers) | A space for collecting and working through technical and ML research papers. |
+| [**AURORA-cam**](https://github.com/dankakshat/AURORA-cam) | Camera-focused creative imaging & interaction — *"d-don't act surprised that it works so smoothly!"* |
+| [**Linear Algebra Visualizer**](https://github.com/dankakshat/Linear-Algebra-Visualizer) | Interactive linear algebra explorer — *"i-if you don't understand eigenvectors after this, that's on you, baka!"* |
+| [**papers**](https://github.com/dankakshat/papers) | My stash of technical & ML research papers — *"no, you can't borrow my notes... f-fine, take a quick look."* |
 
-*More experiments and builds live in my repositories.*
+*More experiments live in my repos... d-don't go snooping through all of them without starring one first!!*
 
-## 🐍 Contribution Animation
+---
+
+## ♟️ All Commits Are Merely Pieces — Ayanokoji Chess Elimination
+
+<p align="center">
+  <em>"W-Watch closely... Ayanokoji clears every single contribution dot using calculated chess moves. Checkmate, b-baka!"</em>
+</p>
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/dankakshat/dankakshat/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/dankakshat/dankakshat/output/github-contribution-grid-snake.svg" />
-    <img alt="Animated snake moving across my GitHub contribution graph" src="https://raw.githubusercontent.com/dankakshat/dankakshat/output/github-contribution-grid-snake.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="assets/ayanokoji-chess-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/ayanokoji-chess-light.svg" />
+    <img width="100%" alt="Ayanokoji playing chess and eliminating GitHub contribution dots" src="assets/ayanokoji-chess-dark.svg" />
   </picture>
 </div>
 
-## 📊 GitHub Activity
+---
+
+## 📊 S-Stop Checking My Stats, Stalker!!
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=dankakshat&show_icons=true&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=3fb950&text_color=c9d1d9&rank_icon=github" alt="GitHub statistics" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dankakshat&layout=compact&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9&langs_count=8" alt="Most used languages" />
+  <img width="88%" src="assets/tsundere-panic.png" alt="W-WAIT!! Why are you checking my stats?!" />
 </div>
 
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=dankakshat&theme=github-dark-blue&hide_border=true&background=0D1117" alt="GitHub contribution streak" />
-</div>
+<br/>
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=dankakshat&bg_color=0d1117&color=c9d1d9&line=3fb950&point=58a6ff&area=true&hide_border=true" alt="GitHub activity graph" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/tsundere-stats-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/tsundere-stats-light.svg" />
+    <img width="100%" src="assets/tsundere-stats-dark.svg" alt="Tsundere GitHub Statistics and Most Used Languages" />
+  </picture>
 </div>
 
+<br/>
+
 <div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=dankakshat&theme=onestar&no-frame=true&no-bg=true&margin-w=8&row=1" alt="GitHub profile trophies" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=dankakshat&hide_border=false&background=0D1117&border=FF4D6D&stroke=3D1A2A&ring=FF4D6D&fire=FF7EB6&currStreakNum=FFE6F0&sideNums=FF7EB6&currStreakLabel=FFB3D9&sideLabels=FFB3D9&dates=C89BB4" />
+    <img src="https://streak-stats.demolab.com?user=dankakshat&hide_border=false&background=FFF7FA&border=E6396B&stroke=F5DCE7&ring=E6396B&fire=FF4D6D&currStreakNum=2B1222&sideNums=D6285E&currStreakLabel=7A4460&sideLabels=7A4460&dates=7A4460" alt="GitHub contribution streak" />
+  </picture>
 </div>
 
 ---
 
 <div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=15&duration=3200&pause=900&color=39FF14&center=true&vCenter=true&width=650&lines=Curiosity+first.+Consistency+next.;The+rest+is+reps." alt="Animated sign-off" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=15&duration=3100&pause=950&color=FF7EB6&center=true&vCenter=true&width=720&lines=W-Well%3F+Are+you+done+staring+at+my+profile+yet%3F!;Fine...+you+can+click+Follow+if+you+REALLY+want+to%2C+baka!" alt="Tsundere sign-off" />
   <br/><br/>
-  <img src="https://komarev.com/ghpvc/?username=dankakshat&style=flat-square&color=1f6feb&label=PROFILE+VIEWS" alt="Profile views" />
-  <br/>
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00c853,100:05080d&height=100&section=footer" alt="Green wave footer" />
+  <img src="https://komarev.com/ghpvc/?username=dankakshat&style=for-the-badge&color=ff4d6d&label=STALKER+VIEWS" alt="Stalker views" />
+  <br/><br/>
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:ff4d6d,45:9d174d,100:0d1117&height=110&section=footer" alt="Tsundere sakura wave footer" />
 </div>
