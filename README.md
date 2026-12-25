@@ -33,6 +33,12 @@
 
   <br/><br/>
 
+  <a href="https://github.com/rustyardorg/rustyard/pulls?q=is%3Apr+is%3Amerged+author%3Adankakshat">
+    <img src="https://rustyard.store/crew/deckhand.svg" alt="Rustyard crew: Deckhand" />
+  </a>
+
+  <br/><br/>
+
   <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=16&duration=3400&pause=1100&color=FFB3D9&center=true&vCenter=true&width=760&lines=%22I-I+only+write+clean+code+because+messy+repos+annoy+me%2C+okay%3F!%22;%22%E5%8B%98%E9%81%95%E3%81%84%E3%81%97%E3%81%AA%E3%81%84%E3%81%A7%E3%82%88%E3%81%AD%E3%81%A3%EF%BC%81%20Don't+misunderstand!%22" alt="Tsundere quote" />
 </div>
 
